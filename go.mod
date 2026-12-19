@@ -29,7 +29,7 @@ require (
 	golang.org/x/sys v0.50.0
 	golang.org/x/text v0.44.0
 	k8s.io/apimachinery v0.0.0-20261217162406-2f186e6d462f
-	k8s.io/client-go v0.0.0-20261217014906-077f30143b2f
+	k8s.io/client-go v0.0.0-20261219054911-f9ec621a8f6a
 	k8s.io/klog/v2 v2.140.0
 	k8s.io/utils v0.0.0-20260626114624-be93311217bd
 	sigs.k8s.io/json v0.0.0-20250730193827-2d320260d730
